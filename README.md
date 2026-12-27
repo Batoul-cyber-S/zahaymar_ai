@@ -27,10 +27,9 @@ zahaymar_ai/
 ├── requirements.txt             # مكتبات Python المطلوبة
 └── README.md                    # 
 
-## 📂 هيكلية المشروع
 ```text
-طريقة التشغيل محلياً
-استنساخ المستودع (Clone):
+**طريقة التشغيل محلياً**
+**استنساخ المستودع (Clone):
 git clone [https://github.com/Batoul-cyber-S/zahaymar_ai.git](https://github.com/Batoul-cyber-S/zahaymar_ai.git)
 cd zahaymar_ai
 تثبيت المكتبات المطلوبة:
