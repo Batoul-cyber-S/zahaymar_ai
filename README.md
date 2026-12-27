@@ -1,28 +1,28 @@
-# 🧠 Alzheimer's Disease Prediction App (`zahaymar_ai`)
+# 🧠 تطبيق التنبؤ بمرض الزهايمر (`zahaymar_ai`)
 
-An interactive **Machine Learning web application** built with **Python** and **Streamlit** that predicts the likelihood of Alzheimer's disease using a trained **Gradient Boosting** classification model (`scikit-learn`).
-
----
-
-## ✨ Features
-- **Fast & Interactive UI:** Clean, easy-to-use web interface powered by Streamlit.
-- **ML-Powered Predictions:** Uses a pre-trained serialized model (`alzheimer_gb_model.joblib`) built with `scikit-learn`.
-- **Lightweight Deployment:** Optimized model size (`~264 KB`) for quick cloud deployment on Streamlit Community Cloud.
+تطبيق ويب تفاعلي يعتمد على **التعلم الآلي (Machine Learning)**، مبني باستخدام لغة **Python** وإطار العمل **Streamlit**، للتنبؤ باحتمالية الإصابة بمرض الزهايمر باستخدام نموذج تصنيف مدرّب بخوارزمية **Gradient Boosting** (عبر مكتبة `scikit-learn`).
 
 ---
 
-## 🛠️ Tech Stack
-- **Language:** Python
-- **Web Framework:** Streamlit
-- **Machine Learning:** Scikit-learn, Joblib
-- **Data Processing:** Pandas, NumPy
+## ✨ المميزات
+- **واجهة سريعة وتفاعلية:** واجهة ويب نظيفة وسهلة الاستخدام مدعومة بـ Streamlit.
+- **تنبؤات مدعومة بالذكاء الاصطناعي:** يعتمد على نموذج مدرّب ومحفوظ مسبقاً (`alzheimer_gb_model.joblib`) تم بناؤه باستخدام `scikit-learn`.
+- **نشر خفيف وسريع:** حجم نموذج محسّن (`~264 كيلوبايت`) للنشر السحابي السريع على منصة Streamlit Community Cloud.
 
 ---
 
-## 📂 Project Structure
+## 🛠️ التقنيات المستخدمة
+- **لغة البرمجة:** Python
+- **إطار عمل الويب:** Streamlit
+- **التعلم الآلي:** Scikit-learn, Joblib
+- **معالجة البيانات:** Pandas, NumPy
+
+---
+
+## 📂 هيكلية المشروع
 ```text
 zahaymar_ai/
-├── app2.py                      # Main Streamlit application
-├── alzheimer_gb_model.joblib    # Trained Gradient Boosting model
-├── requirements.txt             # Python dependencies
-└── README.md                    # Project documentation
+├── app2.py                      # ملف تشغيل تطبيق Streamlit الرئيسي
+├── alzheimer_gb_model.joblib    # نموذج Gradient Boosting المدرّب
+├── requirements.txt             # مكتبات Python المطلوبة
+└── README.md                    # توثيق المشروع
