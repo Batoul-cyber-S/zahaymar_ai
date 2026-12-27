@@ -25,7 +25,10 @@ zahaymar_ai/
 ├── app2.py                      # ملف تشغيل تطبيق Streamlit الرئيسي
 ├── alzheimer_gb_model.joblib    # نموذج Gradient Boosting المدرّب
 ├── requirements.txt             # مكتبات Python المطلوبة
-└── README.md                    # توثيق المشروع
+└── README.md                    # 
+
+## 📂 هيكلية المشروع
+```text
 طريقة التشغيل محلياً
 استنساخ المستودع (Clone):
 git clone [https://github.com/Batoul-cyber-S/zahaymar_ai.git](https://github.com/Batoul-cyber-S/zahaymar_ai.git)
